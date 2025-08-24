@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://example.com/launch/alphaai",
+    "title": "AlphaAI launches customer support agent platform",
+    "snippet": "Early-stage startup AlphaAI debuts an AI agent for L2 support and workflows.",
+    "source": "example.com",
+    "source_type": "rss",
+    "company_name": "AlphaAI",
+    "domain": "alphaai.example",
+    "event_type": "launch",
+    "industry_tags": [
+      "AI/ML",
+      "SaaS"
+    ],
+    "geo": "USA",
+    "hiring_signal": "Hiring Engineers",
+    "product_keywords": [
+      "agents",
+      "customer support"
+    ],
+    "rationale": "Relevant due to launch of AI agent product in support\u2014common sourcing vector.",
+    "hints": {
+      "funding_hint": null,
+      "traction_hint": "Press coverage",
+      "hiring_hint": "Hiring engineers",
+      "product_stage": "Early"
+    },
+    "embedding": null
+  },
+  {
+    "url": "https://sec.example/formd/xyz",
+    "title": "XYZ Corp files Form D for new offering",
+    "snippet": "Securities offering indicates possible financing activity.",
+    "source": "sec.gov",
+    "source_type": "sec",
+    "company_name": "XYZ Corp",
+    "domain": "xyz.example",
+    "event_type": "sec_signal",
+    "industry_tags": [
+      "FinTech"
+    ],
+    "geo": "USA",
+    "hiring_signal": null,
+    "product_keywords": [
+      "financing"
+    ],
+    "rationale": "Form D suggests fundraising\u2014a strong sourcing signal.",
+    "hints": {
+      "funding_hint": "Form D",
+      "traction_hint": null,
+      "hiring_hint": null,
+      "product_stage": null
+    },
+    "embedding": null
+  }
+]
